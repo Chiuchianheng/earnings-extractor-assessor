@@ -15703,5 +15703,432 @@
     "filing_found": false,
     "recheck": true,
     "assessed_at": "2026-11-28T06:37:56+08:00"
+  },
+  {
+    "accession": "0001089063-26-000039",
+    "cik": "1089063",
+    "company": "DICK'S SPORTING GOODS, INC.",
+    "period_end": "2026-10-31",
+    "period_label": "quarter ended 31 October 2026",
+    "verdicts": {
+      "revenue": {
+        "verdict": "cannot check",
+        "reason": "Rechecked: still no filed figure for the quarter, as the 10-Q is not filed yet. The quote is in the release and holds 5,133,468 thousand (5,133.468 USD millions)."
+      },
+      "operating_income": {
+        "verdict": "cannot check",
+        "reason": "Rechecked: still no filed figure for the quarter, as the 10-Q is not filed yet. The quote is in the release and holds 240,793 thousand (240.793 USD millions)."
+      },
+      "net_income": {
+        "verdict": "cannot check",
+        "reason": "Rechecked: still no filed figure for the quarter, as the 10-Q is not filed yet. The quote is in the release and holds 161,216 thousand (161.216 USD millions)."
+      },
+      "diluted_eps": {
+        "verdict": "cannot check",
+        "reason": "Rechecked: still no filed figure for the quarter, as the 10-Q is not filed yet. The quote is in the release and holds 1.87."
+      }
+    },
+    "ratings": {
+      "S1": {
+        "score": 5,
+        "reason": "Every quote is in the release and holds its number (5,133.468; 240.793; 161.216; 1.87). The 10-Q check is still to come; it was not filed at this recheck."
+      },
+      "S2": {
+        "score": 5,
+        "reason": "All four figures are there, and so is the guidance (full-year 2026 net sales of $22.0 billion to $22.2 billion) with its quote."
+      },
+      "S3": {
+        "score": 5,
+        "reason": "Usable as it stands: the four GAAP figures match the release, with four quoted claims and a tone. Revenue growth of 23.2% mostly reflects the Foot Locker acquisition; DICK'S Business sales rose 3.1%."
+      }
+    },
+    "checks": {
+      "revenue": {
+        "extracted": "5,133.468 USD millions",
+        "quote_found": true,
+        "number_in_quote": true,
+        "filed": null,
+        "filed_value": null,
+        "filed_tag": null,
+        "filed_form": null,
+        "filed_on": null,
+        "filed_period": null,
+        "difference": null,
+        "match": null,
+        "note": "There is no filed figure yet for the quarter ending 2026-10-31 under Revenues or RevenueFromContractWithCustomerExcludingAssessedTax. The 10-Q (or, for the quarter that ends the fiscal year, the 10-K) may not be filed yet; EPS for that last quarter is never filed on its own; or the company tags this figure another way."
+      },
+      "operating_income": {
+        "extracted": "240.793 USD millions",
+        "quote_found": true,
+        "number_in_quote": true,
+        "filed": null,
+        "filed_value": null,
+        "filed_tag": null,
+        "filed_form": null,
+        "filed_on": null,
+        "filed_period": null,
+        "difference": null,
+        "match": null,
+        "note": "There is no filed figure yet for the quarter ending 2026-10-31 under OperatingIncomeLoss. The 10-Q (or, for the quarter that ends the fiscal year, the 10-K) may not be filed yet; EPS for that last quarter is never filed on its own; or the company tags this figure another way."
+      },
+      "net_income": {
+        "extracted": "161.216 USD millions",
+        "quote_found": true,
+        "number_in_quote": true,
+        "filed": null,
+        "filed_value": null,
+        "filed_tag": null,
+        "filed_form": null,
+        "filed_on": null,
+        "filed_period": null,
+        "difference": null,
+        "match": null,
+        "note": "There is no filed figure yet for the quarter ending 2026-10-31 under NetIncomeLoss. The 10-Q (or, for the quarter that ends the fiscal year, the 10-K) may not be filed yet; EPS for that last quarter is never filed on its own; or the company tags this figure another way."
+      },
+      "diluted_eps": {
+        "extracted": "1.87 USD per share",
+        "quote_found": true,
+        "number_in_quote": true,
+        "filed": null,
+        "filed_value": null,
+        "filed_tag": null,
+        "filed_form": null,
+        "filed_on": null,
+        "filed_period": null,
+        "difference": null,
+        "match": null,
+        "note": "There is no filed figure yet for the quarter ending 2026-10-31 under EarningsPerShareDiluted. The 10-Q (or, for the quarter that ends the fiscal year, the 10-K) may not be filed yet; EPS for that last quarter is never filed on its own; or the company tags this figure another way."
+      }
+    },
+    "claims": {
+      "M1": {
+        "verdict": "matches",
+        "reason": "Release segment table: DICK'S comp sales 2.6% and DICK'S net sales 3,336,840 against 3,236,860 thousand (+3.1%). Note comp slowed from 5.7% a year ago. Total revenue +23.2% mostly reflects Foot Locker."
+      },
+      "M2": {
+        "verdict": "matches",
+        "reason": "Release table: proforma Foot Locker comp 0.5% against (4.7)% a year ago. Its segment loss narrowed to (40,909) from (46,328) thousand."
+      },
+      "M3": {
+        "verdict": "matches",
+        "reason": "Outlook, consistent with the year-on-year trend: operating income +158.6% on a year ago (240.793 against 93.097), though -45.4% on the previous quarter. The release raises EPS guidance to $11.40-12.25 from $10.94-11.94."
+      },
+      "M4": {
+        "verdict": "cannot check",
+        "reason": "The fundamentals do not test buybacks. The release's note (2) confirms 6.7 million shares repurchased in the 13 weeks, but it gives no dollar amount for the quarter alone."
+      }
+    },
+    "tone": {
+      "verdict": "supported",
+      "reason": "Reported figures rose on a year ago: revenue +23.2%, operating income +158.6%, EPS 1.87 against 0.86. But non-GAAP EPS fell to 1.94 from 2.07, and all figures fell on the previous quarter."
+    },
+    "fundamentals": [
+      {
+        "key": "revenue",
+        "name": "Revenue (USD millions)",
+        "this_quarter": 5133.468,
+        "this_quarter_from": "release",
+        "year_ago": 4167.773,
+        "change_year": 23.2,
+        "previous_quarter": 5586.815,
+        "change_quarter": -8.1
+      },
+      {
+        "key": "operating_income",
+        "name": "Operating income (USD millions)",
+        "this_quarter": 240.793,
+        "this_quarter_from": "release",
+        "year_ago": 93.097,
+        "change_year": 158.6,
+        "previous_quarter": 440.756,
+        "change_quarter": -45.4
+      },
+      {
+        "key": "net_income",
+        "name": "Net income (USD millions)",
+        "this_quarter": 161.216,
+        "this_quarter_from": "release",
+        "year_ago": 75.212,
+        "change_year": 114.3,
+        "previous_quarter": 315.461,
+        "change_quarter": -48.9
+      },
+      {
+        "key": "diluted_eps",
+        "name": "Diluted EPS (USD)",
+        "this_quarter": 1.87,
+        "this_quarter_from": "release",
+        "year_ago": 0.86,
+        "change_year": 117.4,
+        "previous_quarter": 3.5,
+        "change_quarter": -46.6
+      },
+      {
+        "key": "operating_margin",
+        "name": "Operating margin",
+        "this_quarter": 4.690649673865699,
+        "this_quarter_from": "release",
+        "year_ago": 2.2337348987096943,
+        "change_year": 2.5,
+        "previous_quarter": 7.8892177385504985,
+        "change_quarter": -3.2
+      },
+      {
+        "key": "net_margin",
+        "name": "Net margin",
+        "this_quarter": 3.1404890417160485,
+        "this_quarter_from": "release",
+        "year_ago": 1.804608840260734,
+        "change_year": 1.3,
+        "previous_quarter": 5.646526688283038,
+        "change_quarter": -2.5
+      }
+    ],
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "The CEO says comparable sales for the DICK'S Business rose 2.6%, helped by a very strong back-to-school season.",
+        "quote": "Comp sales for the DICK'S Business increased 2.6%, including a very strong back-to-school season.",
+        "quote_found": true
+      },
+      {
+        "id": "M2",
+        "topic": "revenue",
+        "claim": "The Executive Chairman says Foot Locker delivered a slightly positive comp despite a challenging athletic footwear market.",
+        "quote": "We also made progress at Foot Locker and delivered a slightly positive comp, despite a continued challenging athletic footwear marketplace.",
+        "quote_found": true
+      },
+      {
+        "id": "M3",
+        "topic": "outlook",
+        "claim": "The CEO says the company is raising the low end of its full-year comp sales outlook and its operating income expectations.",
+        "quote": "we are raising the low end of our full-year 2026 comp sales outlook and increasing our operating income expectations.",
+        "quote_found": true
+      },
+      {
+        "id": "M4",
+        "topic": "other",
+        "claim": "The Executive Chairman says the company returned over $900 million to shareholders by repurchasing 6.7 million shares in the quarter.",
+        "quote": "During the quarter, we returned over $900 million of capital to shareholders through the opportunistic repurchase of 6.7 million shares",
+        "quote_found": true
+      }
+    ],
+    "watcher_tone": {
+      "label": "positive",
+      "reason": "Management calls the DICK'S quarter strong, notes progress at Foot Locker despite a challenging market, and raises its outlook."
+    },
+    "picked_from_radar": true,
+    "filing_found": false,
+    "recheck": true,
+    "assessed_at": "2026-11-29T06:37:51+08:00"
+  },
+  {
+    "accession": "0001193125-26-479475",
+    "cik": "1333822",
+    "company": "SemiLEDs Corp",
+    "period_end": "2026-08-31",
+    "period_label": "quarter ended 31 August 2026",
+    "verdicts": {
+      "revenue": {
+        "verdict": "confirmed",
+        "reason": "The quote holds 6,416 thousand and the 10-K (full year less nine months) gives 6.417 USD millions, 0.016 per cent apart."
+      },
+      "operating_income": {
+        "verdict": "confirmed",
+        "reason": "The quote holds 454 thousand and the 10-K (full year less nine months) gives 0.453 USD millions, 0.221 per cent apart."
+      },
+      "net_income": {
+        "verdict": "cannot check",
+        "reason": "No filed three-month figure for the quarter ending 2026-08-31 under NetIncomeLoss. The quote is in the release and holds 640 thousand (0.64 USD millions)."
+      },
+      "diluted_eps": {
+        "verdict": "cannot check",
+        "reason": "EPS for the last quarter of a fiscal year is not filed on its own. The quote is in the release and holds 0.08."
+      }
+    },
+    "ratings": {
+      "S1": {
+        "score": 5,
+        "reason": "Revenue (6.416) and operating income (0.454) are confirmed against the 10-K. Net income (0.64) and EPS (0.08) quotes are in the release and hold their numbers; no quarterly filed figure exists for them."
+      },
+      "S2": {
+        "score": 5,
+        "reason": "All four figures are there. The release gives no guidance, so none is missing."
+      },
+      "S3": {
+        "score": 5,
+        "reason": "Usable as it stands: two figures confirmed against the 10-K, the other two quoted exactly, with the drop on the previous quarter and the warning about volatile revenue captured."
+      }
+    },
+    "checks": {
+      "revenue": {
+        "extracted": "6.416 USD millions",
+        "quote_found": true,
+        "number_in_quote": true,
+        "filed": "6.417 USD millions (Revenues, 2026-06-01 to 2026-08-31, 92 days, 10-K (full year less nine months) filed 2026-11-27)",
+        "filed_value": 6.417,
+        "filed_tag": "Revenues",
+        "filed_form": "10-K (full year less nine months)",
+        "filed_on": "2026-11-27",
+        "filed_period": "2026-06-01 to 2026-08-31, 92 days",
+        "difference": "0.016 per cent",
+        "match": true,
+        "note": "The filed figure matches the extracted one (the rule: within 0.5 per cent)."
+      },
+      "operating_income": {
+        "extracted": "0.454 USD millions",
+        "quote_found": true,
+        "number_in_quote": true,
+        "filed": "0.453 USD millions (OperatingIncomeLoss, 2026-06-01 to 2026-08-31, 92 days, 10-K (full year less nine months) filed 2026-11-27)",
+        "filed_value": 0.453,
+        "filed_tag": "OperatingIncomeLoss",
+        "filed_form": "10-K (full year less nine months)",
+        "filed_on": "2026-11-27",
+        "filed_period": "2026-06-01 to 2026-08-31, 92 days",
+        "difference": "0.221 per cent",
+        "match": true,
+        "note": "The filed figure matches the extracted one (the rule: within 0.5 per cent)."
+      },
+      "net_income": {
+        "extracted": "0.64 USD millions",
+        "quote_found": true,
+        "number_in_quote": true,
+        "filed": null,
+        "filed_value": null,
+        "filed_tag": null,
+        "filed_form": null,
+        "filed_on": null,
+        "filed_period": null,
+        "difference": null,
+        "match": null,
+        "note": "There is no filed figure yet for the quarter ending 2026-08-31 under NetIncomeLoss. The 10-Q (or, for the quarter that ends the fiscal year, the 10-K) may not be filed yet; EPS for that last quarter is never filed on its own; or the company tags this figure another way."
+      },
+      "diluted_eps": {
+        "extracted": "0.08 USD per share",
+        "quote_found": true,
+        "number_in_quote": true,
+        "filed": null,
+        "filed_value": null,
+        "filed_tag": null,
+        "filed_form": null,
+        "filed_on": null,
+        "filed_period": null,
+        "difference": null,
+        "match": null,
+        "note": "There is no filed figure yet for the quarter ending 2026-08-31 under EarningsPerShareDiluted. The 10-Q (or, for the quarter that ends the fiscal year, the 10-K) may not be filed yet; EPS for that last quarter is never filed on its own; or the company tags this figure another way."
+      }
+    },
+    "claims": {
+      "M1": {
+        "verdict": "matches",
+        "reason": "Revenue fell 29.3% on the previous quarter, to 6.417 from 9.074 USD millions. The claim leaves out that it also fell 51.5% on a year ago (13.225)."
+      },
+      "M2": {
+        "verdict": "matches",
+        "reason": "Operating margin fell to 7.1% from 15.6% (-8.5 pts). Release table: gross profit 1,481 of 6,416 (23.1%) against 2,460 of 9,074 (27.1%)."
+      },
+      "M3": {
+        "verdict": "matches",
+        "reason": "Outlook, consistent with the latest trend: revenue swung -29.3% on the previous quarter and -51.5% on a year ago, and operating income fell 68.0% on the previous quarter, so large swings are borne out."
+      }
+    },
+    "tone": {
+      "verdict": "supported",
+      "reason": "Cautious fits: revenue -29.3% and operating income -68.0% on the previous quarter, operating margin 7.1% against 15.6%, and EPS 0.08 against 0.18."
+    },
+    "fundamentals": [
+      {
+        "key": "revenue",
+        "name": "Revenue (USD millions)",
+        "this_quarter": 6.417,
+        "this_quarter_from": "10-K",
+        "year_ago": 13.225,
+        "change_year": -51.5,
+        "previous_quarter": 9.074,
+        "change_quarter": -29.3
+      },
+      {
+        "key": "operating_income",
+        "name": "Operating income (USD millions)",
+        "this_quarter": 0.453,
+        "this_quarter_from": "10-K",
+        "year_ago": -0.986,
+        "change_year": null,
+        "previous_quarter": 1.415,
+        "change_quarter": -68.0
+      },
+      {
+        "key": "net_income",
+        "name": "Net income (USD millions)",
+        "this_quarter": 0.64,
+        "this_quarter_from": "release",
+        "year_ago": -1.194,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "diluted_eps",
+        "name": "Diluted EPS (USD)",
+        "this_quarter": 0.08,
+        "this_quarter_from": "release",
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": 0.18,
+        "change_quarter": -55.6
+      },
+      {
+        "key": "operating_margin",
+        "name": "Operating margin",
+        "this_quarter": 7.059373539036934,
+        "this_quarter_from": "10-K",
+        "year_ago": -7.455576559546313,
+        "change_year": 14.5,
+        "previous_quarter": 15.594004849019177,
+        "change_quarter": -8.5
+      },
+      {
+        "key": "net_margin",
+        "name": "Net margin",
+        "this_quarter": 9.973507869721054,
+        "this_quarter_from": "release",
+        "year_ago": -9.028355387523629,
+        "change_year": 19.0,
+        "previous_quarter": null,
+        "change_quarter": null
+      }
+    ],
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "Quarterly revenue fell to $6.4 million from $9.1 million in the previous quarter.",
+        "quote": "Revenue for the fourth quarter of fiscal 2026 was $6.4 million, compared to $9.1 million in the third quarter of fiscal 2026.",
+        "quote_found": true
+      },
+      {
+        "id": "M2",
+        "topic": "margins",
+        "claim": "Gross margin fell to 23% from 27%, and operating margin fell to 7% from 16%, against the previous quarter.",
+        "quote": "GAAP gross margin for the fourth quarter of fiscal 2026 decreased to 23%, compared to 27% for the third quarter of fiscal 2026. Operating margin for the fourth quarter of fiscal 2026 decreased to 7%, compared to 16%",
+        "quote_found": true
+      },
+      {
+        "id": "M3",
+        "topic": "outlook",
+        "claim": "The company expects more buy-sell equipment orders in fiscal 2027 and warns that revenue and other items may vary significantly.",
+        "quote": "the Company anticipates continuing to receive buy-sell purchase orders in fiscal year 2027. As a result of these purchase orders and the associated uncertainty of the business, the Company’s revenue, cost of revenues, receivables, inventories and customer deposits may vary significantly",
+        "quote_found": true
+      }
+    ],
+    "watcher_tone": {
+      "label": "cautious",
+      "reason": "The release reports lower revenue and margins than the previous quarter and warns of uncertainty in the business; it quotes no executive."
+    },
+    "picked_from_radar": true,
+    "filing_found": true,
+    "recheck": false,
+    "assessed_at": "2026-11-29T06:37:51+08:00"
   }
 ]
