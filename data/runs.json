@@ -5527,5 +5527,103 @@
       }
     ],
     "offline": false
+  },
+  {
+    "run_at": "2026-12-03T06:37:42+08:00",
+    "agent": "assessor",
+    "brief": "briefs/2026-12-03-assess.md",
+    "brief_checked": true,
+    "sources": {
+      "ok": 4,
+      "total": 4,
+      "failures": []
+    },
+    "counts": {
+      "to_assess": 4,
+      "checked": 4,
+      "rechecks": 2,
+      "confirmed": 7,
+      "mismatch": 0,
+      "cannot_check": 9
+    },
+    "companies": [
+      {
+        "cik": "1089063",
+        "company": "DICK'S SPORTING GOODS, INC.",
+        "accession": "0001089063-26-000039",
+        "period_label": "quarter ended 31 October 2026",
+        "recheck": true,
+        "confirmed": 0,
+        "mismatch": 0,
+        "cannot_check": 4,
+        "claims_match": 4,
+        "claims_mismatch": 0,
+        "ratings": {
+          "S1": 5,
+          "S2": 5,
+          "S3": 5
+        }
+      },
+      {
+        "cik": "2052053",
+        "company": "Powerlaw Corp.",
+        "accession": "0001213900-26-124958",
+        "period_label": "fiscal year ended 30 September 2026",
+        "recheck": true,
+        "confirmed": 0,
+        "mismatch": 0,
+        "cannot_check": 4,
+        "claims_match": 1,
+        "claims_mismatch": 0,
+        "ratings": {
+          "S1": 5,
+          "S2": 5,
+          "S3": 3
+        }
+      },
+      {
+        "cik": "1653482",
+        "company": "Gitlab Inc.",
+        "accession": "0001628280-26-076476",
+        "period_label": "quarter ended 31 October 2026",
+        "recheck": false,
+        "confirmed": 4,
+        "mismatch": 0,
+        "cannot_check": 0,
+        "claims_match": 2,
+        "claims_mismatch": 1,
+        "ratings": {
+          "S1": 5,
+          "S2": 5,
+          "S3": 5
+        }
+      },
+      {
+        "cik": "29644",
+        "company": "DONALDSON Co INC",
+        "accession": "0000029644-26-000130",
+        "period_label": "quarter ended 31 October 2026",
+        "recheck": false,
+        "confirmed": 3,
+        "mismatch": 0,
+        "cannot_check": 1,
+        "claims_match": 3,
+        "claims_mismatch": 0,
+        "ratings": {
+          "S1": 5,
+          "S2": 5,
+          "S3": 5
+        }
+      }
+    ],
+    "headline": "Checked 4 extractions: 7 figures confirmed, 0 mismatches, 9 cannot check.",
+    "radar_check": {
+      "watch_run_at": "2026-12-03T06:08:53+08:00",
+      "watch_brief": "briefs/2026-12-03-watch.md",
+      "brief_says": 26,
+      "saved_for_run": 26,
+      "match": true
+    },
+    "offline": false
   }
 ]
