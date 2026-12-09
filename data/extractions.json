@@ -2466,5 +2466,143 @@
     "press_release_url": "https://www.sec.gov/Archives/edgar/data/1002590/000117184326007941/exh_991.htm",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/1002590/000117184326007941/0001171843-26-007941-index.htm",
     "saved_at": "2026-12-09T06:07:53+08:00"
+  },
+  {
+    "cik": "1639300",
+    "company": "Ollie's Bargain Outlet Holdings, Inc.",
+    "accession": "0001140361-26-047283",
+    "release_date": "2026-12-08",
+    "period_end": "2026-10-31",
+    "period_label": "quarter ended 31 October 2026",
+    "figures": {
+      "revenue": {
+        "value": 680.158,
+        "unit": "USD millions",
+        "quote": "Net sales | $ | 680,158 | $ | 613,619 | $ | 2,080,391 | $ | 1,869,942"
+      },
+      "operating_income": {
+        "value": 58.503,
+        "unit": "USD millions",
+        "quote": "Operating income | 58,503 | 55,414 | 236,535 | 188,574"
+      },
+      "net_income": {
+        "value": 47.668,
+        "unit": "USD millions",
+        "quote": "Net income | $ | 47,668 | $ | 46,172 | $ | 189,522 | $ | 155,042"
+      },
+      "diluted_eps": {
+        "value": 0.8,
+        "unit": "USD per share",
+        "quote": "Diluted | $ | 0.80 | $ | 0.75 | $ | 3.15 | $ | 2.51"
+      }
+    },
+    "guidance": {
+      "text": "For fiscal 2026, ending 30 January 2027, the company now expects net sales of $2.942 to $2.949 billion, up from $2.928 to $2.941 billion.",
+      "quote": "Net sales | $2.942 to $2.949 billion | $2.928 to $2.941 billion"
+    },
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "The CEO says comparable store sales, net sales and adjusted EPS were all ahead of expectations, with net sales up by double digits.",
+        "quote": "Comparable store sales, net sales, and adjusted earnings per share were all ahead of our expectations, with net sales increasing by double digits"
+      },
+      {
+        "id": "M2",
+        "topic": "margins",
+        "claim": "Gross margin fell 40 basis points to 40.9%, mainly because of investments in price, partly offset by lower supply chain costs.",
+        "quote": "Gross margin decreased 40 basis points to 40.9%. The decrease was primarily driven by targeted investments in price, partially offset by lower supply chain costs resulting from lower tariff expenses and improved productivity in our distribution centers."
+      },
+      {
+        "id": "M3",
+        "topic": "costs",
+        "claim": "SG&A as a share of net sales was flat at 29.4%.",
+        "quote": "Selling, general, and administrative (“SG&A”) expenses as a percentage of net sales were flat at 29.4%"
+      },
+      {
+        "id": "M4",
+        "topic": "outlook",
+        "claim": "The CEO says the results show the durability of the model and progress on strategic initiatives, and positions the company for long-term growth.",
+        "quote": "Our results reinforce the durability of our model and the progress we are making on our strategic initiatives."
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "The CEO is pleased with the quarter, says results beat expectations and calls loyalty growth very strong; the outlook is raised."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/1639300-0001140361-26-047283.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/1639300/000114036126047283/ef20087253_ex99-1.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1639300/000114036126047283/0001140361-26-047283-index.htm",
+    "saved_at": "2026-12-10T06:07:30+08:00"
+  },
+  {
+    "cik": "1639723",
+    "company": "Navan, Inc.",
+    "accession": "0001628280-26-077939",
+    "release_date": "2026-12-08",
+    "period_end": "2026-10-31",
+    "period_label": "quarter ended 31 October 2026",
+    "figures": {
+      "revenue": {
+        "value": 273.474,
+        "unit": "USD millions",
+        "quote": "Revenue | $ | 273,474 | $ | 194,934 | $ | 726,495 | $ | 524,347"
+      },
+      "operating_income": {
+        "value": 1.966,
+        "unit": "USD millions",
+        "quote": "Income (loss) from operations | 1,966 | (79,236) | (41,713) | (107,387)"
+      },
+      "net_income": {
+        "value": -9.494,
+        "unit": "USD millions",
+        "quote": "Net loss | $ | (9,494) | $ | (225,389) | $ | (59,117) | $ | (325,269)"
+      },
+      "diluted_eps": {
+        "value": -0.04,
+        "unit": "USD per share",
+        "quote": "Basic and diluted net loss per share | $ | (0.04) | $ | (4.58) | $ | (0.23) | $ | (6.94)"
+      }
+    },
+    "guidance": {
+      "text": "For the fourth quarter of fiscal 2027, ending 31 January 2027, Navan expects total revenue of $237 to $239 million, 34% growth at the midpoint.",
+      "quote": "Total revenue in the range of $237 - $239 million, representing year-over-year growth of 34% at the midpoint."
+    },
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "The CEO calls the quarter very good and says enterprise momentum is building.",
+        "quote": "We had a really, really good quarter. Enterprise momentum is building, and customers are trusting Navan with more of their business"
+      },
+      {
+        "id": "M2",
+        "topic": "profit",
+        "claim": "The CFO cites 40% revenue growth, a 19% non-GAAP operating margin and the first GAAP operating profit in the company's history.",
+        "quote": "Q3 demonstrated the strength of our model, with 40% revenue growth, a 19% non-GAAP operating margin and GAAP operating profitability for the first time in Navan’s history"
+      },
+      {
+        "id": "M3",
+        "topic": "margins",
+        "claim": "GAAP gross margin rose to 76% from 71% a year earlier.",
+        "quote": "GAAP gross profit reached $208 million, representing 76% gross margin, compared to $138 million, or 71% gross margin in the third quarter of fiscal year 2026."
+      },
+      {
+        "id": "M4",
+        "topic": "outlook",
+        "claim": "The CFO expects revenue growth in the mid-30s per cent in fiscal 2028, with further non-GAAP operating margin expansion.",
+        "quote": "support our increased FY27 outlook and our preliminary expectation for mid-30s% revenue growth in FY28, alongside further non-GAAP operating margin expansion"
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "The CEO calls it a really, really good quarter and the CFO stresses growth, first GAAP operating profit and a raised outlook."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/1639723-0001628280-26-077939.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/1639723/000162828026077939/exhibit991-q327earningspre.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1639723/000162828026077939/0001628280-26-077939-index.htm",
+    "saved_at": "2026-12-10T06:07:30+08:00"
   }
 ]
