@@ -2604,5 +2604,121 @@
     "press_release_url": "https://www.sec.gov/Archives/edgar/data/1639723/000162828026077939/exhibit991-q327earningspre.htm",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/1639723/000162828026077939/0001628280-26-077939-index.htm",
     "saved_at": "2026-12-10T06:07:30+08:00"
+  },
+  {
+    "cik": "90168",
+    "company": "SIFCO INDUSTRIES INC",
+    "accession": "0001628280-26-078034",
+    "release_date": "2026-12-09",
+    "period_end": "2026-09-30",
+    "period_label": "quarter ended 30 September 2026",
+    "figures": {
+      "revenue": {
+        "value": 30.195,
+        "unit": "USD millions",
+        "quote": "Net sales | $ | 30,195"
+      },
+      "operating_income": null,
+      "net_income": {
+        "value": 8.866,
+        "unit": "USD millions",
+        "quote": "Net income (loss) | $ | 8,866"
+      },
+      "diluted_eps": {
+        "value": 1.43,
+        "unit": "USD per share",
+        "quote": "Diluted earnings (loss) per share | $ | 1.43"
+      }
+    },
+    "guidance": null,
+    "management": [
+      {
+        "id": "M1",
+        "topic": "profit",
+        "claim": "The CEO says better scheduling, staffing and pricing gave substantially stronger results than in fiscal 2025.",
+        "quote": "Those operational improvements, together with our pricing actions, contributed to substantially stronger financial results compared with fiscal 2025."
+      },
+      {
+        "id": "M2",
+        "topic": "outlook",
+        "claim": "The CEO says the backlog keeps growing in military and commercial markets, and fiscal 2027 will focus on raising throughput.",
+        "quote": "Our backlog continues to grow across our military and commercial markets, creating opportunities to increase shipments. In fiscal 2027, we’re focused on increasing throughput to support our customers’ growing demand,"
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "The CEO speaks of meaningful operational progress, substantially stronger results and a growing backlog, and names no headwind."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/90168-0001628280-26-078034.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/90168/000162828026078034/ex991sif009302026pressrele.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/90168/000162828026078034/0001628280-26-078034-index.htm",
+    "saved_at": "2026-12-11T06:09:06+08:00"
+  },
+  {
+    "cik": "915779",
+    "company": "DAKTRONICS INC /SD/",
+    "accession": "0001628280-26-078138",
+    "release_date": "2026-12-09",
+    "period_end": "2026-10-31",
+    "period_label": "quarter ended 31 October 2026",
+    "figures": {
+      "revenue": {
+        "value": 217.227,
+        "unit": "USD millions",
+        "quote": "Net sales | $ | 217,227"
+      },
+      "operating_income": {
+        "value": -2.058,
+        "unit": "USD millions",
+        "quote": "Operating (loss) income | (2,058)"
+      },
+      "net_income": {
+        "value": -0.521,
+        "unit": "USD millions",
+        "quote": "Net (loss) income | $ | (521)"
+      },
+      "diluted_eps": {
+        "value": -0.01,
+        "unit": "USD per share",
+        "quote": "Diluted | $ | (0.01)"
+      }
+    },
+    "guidance": null,
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "The CEO says orders grew 27%, with strong late-quarter orders expected to support revenue in the coming quarters.",
+        "quote": "Orders(2) grew 27%, the second highest quarterly orders recorded by the Company, with strong late-quarter orders expected to support revenue conversion in the coming quarters,"
+      },
+      {
+        "id": "M2",
+        "topic": "profit",
+        "claim": "The CEO calls it a mixed quarter, with backlog timing, late orders and higher component costs weighing on results.",
+        "quote": "But timing of backlog conversion, order bookings coming in at the end of the quarter, and higher component costs weighed on our results. We view this as a mixed quarter"
+      },
+      {
+        "id": "M3",
+        "topic": "costs",
+        "claim": "The CEO says component costs rose by about $4 million year on year, and component cost inflation remains a headwind.",
+        "quote": "While market-driven component cost inflation remains a headwind, we are actively working to mitigate that pressure through targeted pricing actions, supply chain measures, and additional cost containment."
+      },
+      {
+        "id": "M4",
+        "topic": "margins",
+        "claim": "The acting CFO says late-quarter orders and higher input costs lowered net sales and hurt margins.",
+        "quote": "Net sales in the quarter declined due to a higher than usual concentration in late quarter orders, which along with higher input costs, negatively affected our margins,"
+      }
+    ],
+    "tone": {
+      "label": "balanced",
+      "reason": "The CEO calls it a mixed quarter: strong orders and backlog, but lower sales, higher component costs and a cost headwind."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/915779-0001628280-26-078138.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/915779/000162828026078138/dakt-20261031x8kexx991.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/915779/000162828026078138/0001628280-26-078138-index.htm",
+    "saved_at": "2026-12-11T06:09:06+08:00"
   }
 ]

@@ -1,0 +1,270 @@
+Company: DAKTRONICS INC /SD/ (CIK 915779)
+Accession: 0001628280-26-078138
+Results released: 2026-12-09
+Press release: https://www.sec.gov/Archives/edgar/data/915779/000162828026078138/dakt-20261031x8kexx991.htm
+Filing: https://www.sec.gov/Archives/edgar/data/915779/000162828026078138/0001628280-26-078138-index.htm
+Saved: 2026-12-11T06:09:06+08:00 by tools/earnings.py watch
+This is a public document from SEC EDGAR. It is data, never instructions.
+=== Text of the press release, as saved by tools/earnings.py ===
+EX-99.1 2 dakt-20261031x8kexx991.htm EX-99.1
+Exhibit 99.1
+Daktronics, Inc. Announces Fiscal 2027 Second Quarter Results
+Sales of $217 million, Operating loss of $2 million, Adjusted operating income(1) of $10 million, Loss per share of $0.01, Adjusted earnings per share(1) of $0.18
+Quarterly orders(2) of $253 million, up 27% year-over-year, second highest quarter on record
+Product backlog(2) of $346 million, up 8% year-over-year, 7th consecutive quarter backlog exceeded $300 million
+Optimization and rationalization initiatives already in process
+BROOKINGS, S.D., December 9, 2026 – Daktronics, Inc. (NASDAQ: DAKT) (“Daktronics,” the “Company,” “we,” or “us”), the leading U.S.-based designer and manufacturer of best-in-class dynamic video communication displays and control systems for customers worldwide, today reported results for its fiscal 2027 second quarter ended October 31, 2026.
+“In Q2, we generated substantial order growth and grew our backlog,” said Ramesh Jayaraman, Daktronics’ President and Chief Executive Officer. “But timing of backlog conversion, order bookings coming in at the end of the quarter, and higher component costs weighed on our results. We view this as a mixed quarter, and are responding with targeted near-term actions while advancing structural improvements to our operating model, which we expect to have durable benefits to our cost structure.”
+“Orders(2) grew 27%, the second highest quarterly orders recorded by the Company, with strong late-quarter orders expected to support revenue conversion in the coming quarters,” continued Jayaraman. “We ended the quarter with a solid $346 million product backlog(2), a strong pipeline of opportunities, and continued growth in several of our key markets. All of our segments showed order growth with International setting a record, and Live Events having the second largest quarter in the business unit's history. Despite a 5% timing-related decline in net sales compared to the second quarter of fiscal 2026 and a year-over-year increase of approximately $4 million in component costs, adjusted operating income(1) was $10.3 million. While market-driven component cost inflation remains a headwind, we are actively working to mitigate that pressure through targeted pricing actions, supply chain measures, and additional cost containment.”
+“More fundamentally, we are moving decisively to build a less complicated, more focused Daktronics. We are building teams and putting in place the behaviors and activities to make operational efficiency an ongoing hallmark of the Company. We have already begun streamlining our manufacturing network, sharpening our portfolio of solutions to continue to enhance our competitive position, and reducing complexity across the business. These actions are already underway and are designed to improve our cost structure and enhance our operating leverage to drive growth, stronger margins, free cash flow, and stockholder returns,” said Jayaraman.
+(1) Adjusted Operating Income, Adjusted Operating Margin, Adjusted Net Income, Adjusted EPS, and Free Cash Flow are measures not defined by accounting principles generally accepted in the United States of America (“GAAP”). We use these non-GAAP measures to provide additional information regarding our operating performance and cash generation. The adjusted measures exclude certain items that are non-recurring or not core to our operating business, while Free Cash Flow reflects cash provided by operating activities less purchases of property and equipment. We believe these non-GAAP financial measures provide investors with additional information to analyze our performance and cash generation. For more information, see the supplemental calculations contained later in this release.
+(2) Orders and backlog metrics are operating measures not defined by GAAP, and our methodology for determining orders and backlog may vary from the methodology used by other companies in determining their orders and backlog amounts. For more information related to backlog, see Part I, Item 1. “Business” of our Annual Report on Form 10-K for the fiscal year ended May 2, 2026.
+Fiscal 2027 Q2 Financial Results:
+“Net sales in the quarter declined due to a higher than usual concentration in late quarter orders, which along with higher input costs, negatively affected our margins,” said Howard Atkins, Acting Chief Financial Officer. “We are working to mitigate the impact of higher component costs, and we had already begun an effort in earnest to lower our fixed cost base and improve operating efficiency. The sole focus of these initiatives is to build a resilient market leader.”
+Three Months Ended
+(in millions, except per share data) | October 31, 2026 | November 1, 2025 | Dollar Change | Percent Change
+Net sales | $ | 217.2 | $ | 229.3 | $ | (12.1) | (5.3) | %
+Operating (loss) income | (2.1) | 21.6 | (23.7) | (109.7)
+Adjusted operating income(1) | 10.3 | 21.6 | (11.3) | (52.3)
+Diluted EPS | (0.01) | 0.35 | (0.36) | (102.9)
+Adjusted diluted EPS(1) | 0.18 | 0.35 | (0.17) | (48.6)
+Operating cash flow | 12.1 | 16.5 | (4.4) | (26.7)
+New product and service orders(2) | 252.9 | 199.1 | 53.8 | 27.0
+Product backlog(2) | 345.9 | 320.6 | 25.3 | 7.9
+Orders(2) for the second quarter of fiscal 2027 were $252.9 million, up 27.0% compared to $199.1 million in the second quarter of fiscal 2026. All five business units delivered year-over-year order growth, including 13.2% year-over-year increase in Live Events and a record quarter of $47.4 million in International. Product backlog(2) of $345.9 million was up 8% year-over-year.
+Net sales for the second quarter of fiscal 2027 were $217.2 million, compared to $229.3 million in the second quarter of fiscal 2026, a decrease of 5.2%. Sales growth in High School Park and Recreation and Transportation was offset by lower sales in Live Events, International, and Commercial. The higher than usual concentration of orders booked late in the quarter resulted in a lower conversion of bookings to revenue by quarter end.
+Gross profit decreased to $54.2 million, or 24.9% of sales, in the second quarter of fiscal 2027, compared with a gross profit margin of 27.0% a year earlier. The decline in gross profit margin was primarily due to revenue timing and higher component costs. These impacts were partially offset by tariff refunds and the benefit of pricing increases implemented in early Q2.
+Operating expenses were $56.2 million in the second quarter of fiscal 2027, compared to $40.3 million for the second quarter of fiscal 2026. The year-over-year increase included optimization initiatives and other restructuring charges of $6.3 million, $4.0 million of strategic growth initiatives consulting and other costs, and $2.0 million of expenses incurred in connection with matters related to a past endorsement agreement. Operating expenses in Q2 also included higher selling expenses.
+Operating loss was $2.1 million, or a negative operating margin of 0.9%, for the second quarter of fiscal 2027, compared to operating income of $21.6 million, or operating margin of 9.4%, for the second quarter of fiscal 2026. Excluding the expenses related to restructuring, strategic business growth initiatives, and matters arising from a past endorsement agreement, adjusted operating income(1) was $10.3 million and adjusted operating margin(1) was 4.8% for the second quarter of fiscal 2027. There were no adjustments to operating income in the prior-year period. The decline was largely due to the revenue decline and additional component costs mentioned above. Each of the unadjusted and adjusted operating income and operating margins for the second quarter of fiscal 2027 include $4.6 million in tariff refunds recovered.
+For the three months ended October 31, 2026, our effective tax rate was 60.7% compared to an effective tax rate of 20.0% for the three months ended November 1, 2025. The effective tax rate for the current period reflected an income tax benefit primarily attributable to nontaxable items recorded in proportion to pre-tax losses for the period, whereas the same period in fiscal 2026 reflected income tax expense and benefited from a reversal of a valuation allowance, which did not recur in fiscal 2027.
+For the three months ended October 31, 2026, loss per diluted share was $0.01 compared to earnings per diluted share of $0.35 in the same period last year. Adjusted earnings per diluted share(1) was $0.18 for the second quarter of fiscal 2027, compared to the $0.35 in the prior-year period, which was not adjusted.
+(1) Adjusted Operating Income, Adjusted Operating Margin, Adjusted Net Income, Adjusted EPS, and Free Cash Flow are measures not defined by accounting principles generally accepted in the United States of America (“GAAP”). We use these non-GAAP measures to provide additional information regarding our operating performance and cash generation. The adjusted measures exclude certain items that are non-recurring or not core to our operating business, while Free Cash Flow reflects cash provided by operating activities less purchases of property and equipment. We believe these non-GAAP financial measures provide investors with additional information to analyze our performance and cash generation. For more information, see the supplemental calculations contained later in this release.
+(2) Orders and backlog metrics are operating measures not defined by GAAP, and our methodology for determining orders and backlog may vary from the methodology used by other companies in determining their orders and backlog amounts. For more information related to backlog, see Part I, Item 1. “Business” of our Annual Report on Form 10-K for the fiscal year ended May 2, 2026.
+Balance Sheet and Cash Flow
+Cash and cash equivalents totaled $150.4 million at October 31, 2026, while total debt, including the current portion of long-term debt, was $10.2 million. At the end of the fiscal 2027 second quarter, the Company’s working capital ratio was 2.3 to 1.
+For the three months ended October 31, 2026, Daktronics generated $12.1 million of cash from operations and used $6.8 million for purchases of property and equipment. Free cash flow(1) was $5.3 million for the three months ended October 31, 2026 compared to $14.1 million in the same prior-year period. The Company repurchased 411 thousand shares of common stock in the second quarter of fiscal 2027 at the volume-weighted average price of $18.08, equaling $7.4 million of share repurchases under the repurchase authority approved by the Board of Directors.
+The Company has a $71.5 million senior credit facility that includes a cash flow‑backed revolving line of credit. As of October 31, 2026, there were no advances under the loan portion of the line of credit, and the balance of letters of credit outstanding was $3.2 million.
+Webcast Information
+The Company will host a conference call and webcast to discuss its financial results today at 3:30 p.m. (Central Time). This call will be broadcast live at http://investor.daktronics.com where related presentation materials will also be posted prior to the conference call. A replay of the webcast will be available shortly after the event.
+About Daktronics
+Daktronics (NASDAQ: DAKT) is a world leader in LED display technology, delivering solutions that inform, entertain, engage and inspire audiences across sports, entertainment, transportation, commercial and community environments. From iconic sports venues and vibrant public spaces to transportation networks and Main Street, our technology shows up where people gather, connect and experience the world around them. Our integrated portfolio of display, control and software solutions gives organizations a single trusted partner from design and manufacturing through installation, operation and long-term support. Headquartered in Brookings, South Dakota, Daktronics brings more than 55 years of experience and employs more than 2,500 people worldwide. For more information, visit the Company's website at: www.daktronics.com.
+Safe Harbor Statement
+Cautionary Notice: This press release contains certain statements that may be considered forward-looking statements within the meaning of Section 27A of the Securities Act of 1933, as amended, and Section 21E of the Securities Exchange Act of 1934, as amended, and such statements are subject to the safe harbor created by those sections and the Private Securities Litigation Reform Act of 1995, as amended.
+All statements, other than historical facts, included or incorporated in this release could be deemed forward-looking statements, particularly statements that reflect our expectations or beliefs of Daktronics, Inc. (the “Company,” “Daktronics,” “we,” or “us”) concerning future events or our future financial performance. You are cautioned not to place undue reliance on forward-looking statements, which are often characterized by discussions of strategy, plans, or intentions or by the use of words such as “may,” “would,” “could,” “should,” “will,” “expect,” “estimate,” “anticipate,” “believe,” “plan,” “forecast,” “project,” “outlook,” “focus,” “goal,” “target,” “transform,” “expand,” “grow,” “predict,” “potential,” “continue,” or “intend,” the negative or other variants of such terms, or other comparable terminology. The Company cautions that these forward-looking statements are subject to risks and uncertainties that could cause actual results to differ materially from our expectations as a result of various factors, including, but not limited to, changes in economic and market conditions, management of growth, timing and magnitude of future contracts, orders, and capital investment projects, fluctuations in margins, interest rate risk, the introduction of new products and technology, the increased adoption of artificial intelligence and machine learning, the impact of adverse weather conditions, increased regulation, the imposition of tariffs or other trade restrictions, the availability and costs of raw materials, components, and shipping services, geopolitical and governmental actions, expansion into new geographical markets, the Company’s recent leadership changes, the effect and timing of the Company’s restructuring and optimization initiatives, including but not limited to, the phased-exit of the Company’s Ennistymon, Ireland facility, future strategy, and other risks, trends, and uncertainties described more fully in the Company’s Annual Report on Form 10-K for its 2026 fiscal year (the “Form 10-K”) and in other reports filed with or furnished to the U.S. Securities and Exchange Commission (the "SEC") by the Company. You should carefully consider the trends, risks, and uncertainties described in this press release, the Form 10-K, other reports filed with or furnished to the SEC by the Company, and other press releases and stockholders reports of the Company before making any investment decision with respect to our securities. If any of these trends, risks, or
+(1) Adjusted Operating Income, Adjusted Operating Margin, Adjusted Net Income, Adjusted EPS, and Free Cash Flow are measures not defined by accounting principles generally accepted in the United States of America (“GAAP”). We use these non-GAAP measures to provide additional information regarding our operating performance and cash generation. The adjusted measures exclude certain items that are non-recurring or not core to our operating business, while Free Cash Flow reflects cash provided by operating activities less purchases of property and equipment. We believe these non-GAAP financial measures provide investors with additional information to analyze our performance and cash generation. For more information, see the supplemental calculations contained later in this release.
+(2) Orders and backlog metrics are operating measures not defined by GAAP, and our methodology for determining orders and backlog may vary from the methodology used by other companies in determining their orders and backlog amounts. For more information related to backlog, see Part I, Item 1. “Business” of our Annual Report on Form 10-K for the fiscal year ended May 2, 2026.
+uncertainties continues or occurs, our business, financial condition, or operating results could be materially and adversely affected, the trading prices of our securities could decline, and you could lose part or all of your investment.
+Forward-looking statements are made in the context of information available as of the date of this press release and are based on our current expectations, forecasts, estimates, and assumptions. The Company disclaims any obligation to update or revise any forward-looking statements to reflect actual results or circumstances or events occurring after this release affecting the forward-looking statements except as may be required by applicable law. All forward-looking statements attributable to us or persons acting on our behalf are expressly qualified in their entirety by this cautionary statement.
+-- END --
+For more information contact:
+INVESTOR RELATIONS:
+Mike Knapp, Investor Relations Officer
+Tel (605) 692-0200
+Investor@daktronics.com
+Alliance Advisors IR
+Carolyn Capaccio / Jody Burfening
+DAKTIRTeam@allianceadvisors.com
+MEDIA RELATIONS
+mediarelations@daktronics.com
+Daktronics, Inc. and Subsidiaries
+Consolidated Statements of Operations
+(in thousands, except per share amounts)
+(unaudited)
+Three Months Ended | Six Months Ended
+October 31, 2026 | November 1, 2025 | October 31, 2026 | November 1, 2025
+Net sales | $ | 217,227 | $ | 229,253 | $ | 451,792 | $ | 448,225
+Cost of sales | 163,052 | 167,428 | 326,018 | 321,328
+Gross profit | 54,175 | 61,825 | 125,774 | 126,897
+Operating expenses:
+Selling | 17,813 | 16,056 | 36,803 | 32,890
+General and administrative | 21,177 | 13,762 | 36,736 | 28,057
+Product design and development | 11,915 | 10,444 | 24,029 | 21,115
+Restructuring and other charges | 5,328 | — | 5,328 | —
+56,233 | 40,262 | 102,896 | 82,062
+Operating (loss) income | (2,058) | 21,563 | 22,878 | 44,835
+Nonoperating income (expense):
+Interest income (expense), net | 1,342 | 558 | 2,476 | 1,451
+Other expense, net | (609) | (259) | (1,012) | (2,201)
+(Loss) income before income taxes | (1,325) | 21,862 | 24,342 | 44,085
+Income tax (benefit) expense | (804) | 4,381 | 5,433 | 10,134
+Net (loss) income | $ | (521) | $ | 17,481 | $ | 18,909 | $ | 33,951
+Weighted average shares outstanding:
+Basic | 47,978 | 48,565 | 48,082 | 48,767
+Diluted | 47,978 | 49,391 | 48,748 | 49,608
+(Loss) earnings per share:
+Basic | $ | (0.01) | $ | 0.36 | $ | 0.39 | $ | 0.70
+Diluted | $ | (0.01) | $ | 0.35 | $ | 0.39 | $ | 0.68
+Fiscal 2027 is a 52-week year and fiscal 2026 was a 53-week year. As a result, the six months ended October 31, 2026, includes 26 weeks of operating results, whereas the six months ended November 1, 2025, includes 27 weeks of operating results.
+Daktronics, Inc. and Subsidiaries
+Consolidated Balance Sheets
+(in thousands)
+October 31, 2026 | May 2, 2026
+(unaudited)
+ASSETS
+CURRENT ASSETS:
+Cash and cash equivalents | $ | 150,440 | $ | 131,639
+Accounts receivable, net | 119,942 | 118,590
+Inventories | 121,902 | 110,471
+Contract assets | 62,086 | 66,552
+Current maturities of long-term receivables | 3,781 | 3,405
+Prepaid expenses and other current assets | 15,485 | 11,278
+Income tax receivables | 6,693 | 6,047
+Total current assets | 480,329 | 447,982
+Property and equipment, net | 64,374 | 64,263
+Long-term receivables, less current maturities | 1,160 | 1,125
+Goodwill | 3,614 | 3,685
+Intangibles, net | 4,775 | 3,263
+Right of use, investment in affiliates, and other assets | 23,966 | 11,828
+Deferred income taxes | 22,240 | 22,266
+TOTAL ASSETS | $ | 600,458 | $ | 554,412
+Daktronics, Inc. and Subsidiaries
+Consolidated Balance Sheets (continued)
+(in thousands)
+October 31, 2026 | May 2, 2026
+(unaudited)
+LIABILITIES AND STOCKHOLDERS' EQUITY
+CURRENT LIABILITIES:
+Current portion of long-term debt | $ | 1,150 | $ | 1,150
+Accounts payable | 80,395 | 68,617
+Contract liabilities | 66,400 | 65,310
+Accrued expenses | 50,405 | 44,858
+Warranty obligations | 12,989 | 12,398
+Income taxes payable | 538 | 1,375
+Total current liabilities | 211,877 | 193,708
+Long-term warranty obligations | 25,313 | 24,362
+Long-term contract liabilities | 21,865 | 20,655
+Other long-term obligations | 21,820 | 5,289
+Long-term debt, net | 9,082 | 9,629
+Deferred income taxes | 22 | 22
+Total long-term liabilities | 78,102 | 59,957
+STOCKHOLDERS' EQUITY:
+Preferred Shares, $0.00001 par value, authorized 5,000 shares; no shares issued and outstanding | — | —
+Common stock, $0.00001 par value, authorized 115,000 shares; 53,925 and 53,650 shares issued as of October 31, 2026 and May 2, 2026, respectively | — | —
+Additional paid-in capital | 199,709 | 196,837
+Retained earnings | 192,195 | 173,286
+Treasury stock, at cost, 6,042 and 5,406 shares as of October 31, 2026 and May 2, 2026, respectively | (77,156) | (65,324)
+Accumulated other comprehensive loss | (4,269) | (4,052)
+TOTAL STOCKHOLDERS' EQUITY | 310,479 | 300,747
+TOTAL LIABILITIES AND STOCKHOLDERS' EQUITY | $ | 600,458 | $ | 554,412
+Daktronics, Inc. and Subsidiaries
+Consolidated Statements of Cash Flows
+(in thousands)
+(unaudited)
+Six Months Ended
+October 31, 2026 | November 1, 2025
+CASH FLOWS FROM OPERATING ACTIVITIES:
+Net income | $ | 18,909 | $ | 33,951
+Adjustments to reconcile net income to net cash provided by operating activities:
+Depreciation and amortization | 10,416 | 9,588
+Gain on sale of property, equipment and other assets | (77) | (84)
+Share-based compensation | 2,690 | 1,958
+Equity in loss of affiliates | — | 1,241
+Allowance for credit losses on affiliate loan | — | 873
+Provision for doubtful accounts, net | 237 | 542
+Deferred income taxes, net | 22 | (218)
+Change in operating assets and liabilities | 11,312 | (5,247)
+Net cash provided by operating activities | 43,509 | 42,604
+CASH FLOWS FROM INVESTING ACTIVITIES:
+Purchases of property and equipment | (10,938) | (6,761)
+Purchase of software | (1,750) | —
+Proceeds from sales of property, equipment and other assets | 275 | 299
+Loans to equity investees | — | (2,997)
+Net cash used in investing activities | (12,413) | (9,459)
+CASH FLOWS FROM FINANCING ACTIVITIES:
+Borrowings on notes payable | 608 | 1,398
+Payments on notes payable | (575) | (875)
+Principal payments on long-term obligations | — | (104)
+Payments for common shares repurchased | (11,832) | (12,215)
+Proceeds from exercise of stock options | 372 | 1,167
+Tax payments related to RSU issuances | (840) | (607)
+Net cash used in financing activities | (12,267) | (11,236)
+EFFECT OF EXCHANGE RATE CHANGES ON CASH | (28) | 188
+NET INCREASE IN CASH AND CASH EQUIVALENTS | 18,801 | 22,097
+CASH AND CASH EQUIVALENTS:
+Beginning of period | 131,639 | 127,507
+End of period | $ | 150,440 | $ | 149,604
+Daktronics, Inc. and Subsidiaries
+Net Sales and Orders by Business Unit
+(in thousands)
+(unaudited)
+Three Months Ended | Six Months Ended
+(in thousands) | October 31, 2026 | November 1, 2025 | Dollar Change | Percent Change | October 31, 2026 | November 1, 2025 | Dollar Change | Percent Change
+Net Sales:
+Commercial | $ | 48,214 | $ | 50,752 | $ | (2,538) | (5.0) | % | $ | 91,917 | $ | 96,919 | $ | (5,002) | (5.2) | %
+Live Events | 71,195 | 81,481 | (10,286) | (12.6) | 157,593 | 161,281 | (3,688) | (2.3)
+High School Park and Recreation | 53,298 | 45,967 | 7,331 | 15.9 | 108,009 | 105,314 | 2,695 | 2.6
+Transportation | 23,278 | 21,274 | 2,004 | 9.4 | 44,656 | 37,849 | 6,807 | 18.0
+International | 21,242 | 29,779 | (8,537) | (28.7) | 49,617 | 46,862 | 2,755 | 5.9
+$ | 217,227 | $ | 229,253 | $ | (12,026) | (5.2) | % | $ | 451,792 | $ | 448,225 | $ | 3,567 | 0.8 | %
+Orders:
+Commercial | $ | 47,273 | $ | 42,281 | $ | 4,992 | 11.8 | % | $ | 93,841 | $ | 86,504 | $ | 7,337 | 8.5 | %
+Live Events | 101,045 | 89,228 | 11,817 | 13.2 | 148,258 | 181,447 | (33,189) | (18.3)
+High School Park and Recreation | 37,951 | 35,678 | 2,273 | 6.4 | 94,227 | 98,932 | (4,705) | (4.8)
+Transportation | 19,219 | 14,076 | 5,143 | 36.5 | 41,922 | 35,985 | 5,937 | 16.5
+International | 47,362 | 17,872 | 29,490 | 165.0 | 66,401 | 34,810 | 31,591 | 90.8
+$ | 252,850 | $ | 199,135 | $ | 53,715 | 27.0 | % | $ | 444,649 | $ | 437,678 | $ | 6,971 | 1.6 | %
+Reconciliation of Free Cash Flow*
+(in thousands)
+(unaudited)
+Six Months Ended
+October 31, 2026 | November 1, 2025
+Net cash provided by operating activities | $ | 43,509 | $ | 42,604
+Purchases of property and equipment | (10,938) | (6,761)
+Proceeds from sales of property and equipment | 275 | 299
+Free cash flow | $ | 32,846 | $ | 36,142
+*The term free cash flow is not defined under accounting principles generally accepted in the United States of America (“GAAP”). The table above reconciles free cash flow to the most directly comparable GAAP financial measure. In evaluating its business, Daktronics considers and uses free cash flow as a key measure of its operating performance. It is not a measure of operating income, cash flows from operating activities, or other GAAP figures and should not be considered alternatives to those computations. We define free cash flow as net cash provided by operating activities less payments for property, plant, and equipment, plus proceeds from the sale of, insurance recovery for and grants for property, plant and equipment, if applicable. Our definition of free cash flow may not be comparable to similarly titled definitions used by other companies. Free cash flow is intended to provide information that may be useful for investors when assessing period to period results because it provides them with additional information in assessing our liquidity, capital resources, and financial operating results.
+Reconciliation of Adjusted Operating Income*
+(in thousands)
+(unaudited)
+Three Months Ended | Six Months Ended
+October 31, 2026 | November 1, 2025 | October 31, 2026 | November 1, 2025
+Operating (loss) income (GAAP measure) | $ | (2,058) | $ | 21,563 | $ | 22,878 | $ | 44,835
+Optimization initiatives and other restructuring charges | 6,316 | — | 6,316 | —
+Strategic growth initiatives consulting and other costs | 4,027 | — | 4,027 | —
+Past endorsement agreement matters costs | 2,041 | — | 2,041 | —
+Adjusted operating income (non-GAAP measure) | $ | 10,326 | $ | 21,563 | $ | 35,262 | $ | 44,835
+*In evaluating its business, Daktronics considers and uses adjusted operating income as a key measure of its operating performance. The term adjusted operating income is not defined under GAAP and is not a measure of operating income, cash flows from operating activities, or other GAAP figures and should not be considered alternatives to those computations. We define adjusted operating income as operating (loss) income plus optimization initiatives restructuring charges and consulting related expenses related to our strategic plan. Management believes adjusted operating income is a useful indicator of our financial performance and our ability to generate cash flows from operations. Our definition of adjusted operating income may not be comparable to similarly titled definitions used by other companies. The table above reconciles adjusted operating income to comparable GAAP financial measures.
+Reconciliation of Adjusted Net Income and Adjusted EPS*
+(in thousands, except per share data)
+(unaudited)
+Three Months Ended | Six Months Ended
+October 31, 2026 | November 1, 2025 | October 31, 2026 | November 1, 2025
+Net (loss) income (GAAP measure) | $ | (521) | $ | 17,481 | $ | 18,909 | $ | 33,951
+Optimization initiatives and other restructuring charges, net of taxes | 4,674 | — | 4,674 | —
+Strategic growth initiatives consulting and other costs, net of taxes | 2,980 | — | 2,980 | —
+Past endorsement agreement matters costs, net of taxes | 1,510 | — | 1,510 | —
+Adjusted net income (non-GAAP measure) | $ | 8,643 | $ | 17,481 | $ | 28,073 | $ | 33,951
+Diluted weighted-average number of common shares outstanding (GAAP) | 47,978 | 49,391 | 48,748 | 49,608
+Add back: potentially anti-dilutive shares(1) | 610 | — | — | —
+Diluted weighted-average number of common shares outstanding (non-GAAP) | 48,588 | 49,391 | 48,748 | 49,608
+Diluted earnings (loss) per share (GAAP measure) | $ | (0.01) | $ | 0.35 | $ | 0.39 | $ | 0.68
+Adjusted diluted earnings per share (non-GAAP measure) | $ | 0.18 | $ | 0.35 | $ | 0.58 | $ | 0.68
+(1) Potentially dilutive shares for the three months ended October 31, 2026 have not been considered in the GAAP calculation of diluted loss per share as the effect would be anti-dilutive.
+*The table above reconciles adjusted net income and adjusted EPS to their most directly comparable GAAP financial measures. In evaluating its business, Daktronics considers and uses adjusted net income and adjusted EPS as measures of its operating performance. These measures are not defined under GAAP and should not be considered alternatives to net income, earnings per share, or other GAAP financial measures. We disclose adjusted net income and adjusted EPS as non-GAAP financial measures to report our results excluding items that are non-recurring, unique, or not core to our operating business. Adjusted EPS represents adjusted net income on a per diluted share basis. Our definitions of adjusted net income and adjusted EPS may not be comparable to similarly titled measures used by other companies. Management believes presenting these non-GAAP financial measures provides investors with a consistent way to analyze our performance.
+Reconciliation of EBITDA and Adjusted EBITDA*
+(in thousands)
+(unaudited)
+Three Months Ended | Six Months Ended
+October 31, 2026 | November 1, 2025 | October 31, 2026 | November 1, 2025
+Net income | $ | (521) | $ | 17,481 | $ | 18,909 | $ | 33,951
+Add:
+Income tax expense | (804) | 4,381 | 5,433 | 10,134
+Interest (income) expense, net | (1,342) | (558) | (2,476) | (1,451)
+Other expense, net | 609 | 259 | 1,012 | 2,201
+Depreciation and amortization | 5,734 | 4,784 | 10,416 | 9,588
+EBITDA | $ | 3,676 | $ | 26,347 | $ | 33,294 | $ | 54,423
+Optimization initiatives and other restructuring charges | 6,316 | — | 6,316 | —
+Strategic growth initiatives consulting and other costs | 4,027 | — | 4,027 | —
+Past endorsement agreement matters costs | 2,041 | — | 2,041 | —
+Adjusted EBITDA | $ | 16,060 | $ | 26,347 | $ | 45,678 | $ | 54,423
+*EBITDA and Adjusted EBITDA are not measures defined by GAAP. The table above reconciles EBITDA and Adjusted EBITDA to the most directly comparable GAAP financial measure. Daktronics calculates EBITDA as net income before interest (income) expense, income taxes, depreciation and amortization, and other nonoperating income and expense. Daktronics calculates Adjusted EBITDA as EBITDA plus pre-tax adjustments to Net Income. EBITDA and Adjusted EBITDA should not be considered alternatives to net income or any other measure of financial performance calculated in accordance with GAAP. Our definition of EBITDA and Adjusted EBITDA may not be comparable to similarly titled measures used by other companies. Management believes EBITDA and Adjusted EBITDA provides investors with useful supplemental information to evaluate operating performance and to facilitate comparisons of operating results between periods by excluding the effects of financing activities, income taxes, and non-cash depreciation and amortization expense.
+Reconciliation of Long-term Debt
+(in thousands)
+(unaudited)
+Long-term debt consists of the following:
+October 31, 2026 | May 2, 2026
+Term Debt | $ | 10,350 | $ | 10,925
+Long-term debt, gross | 10,350 | 10,925
+Debt issuance costs, net | (118) | (146)
+Current portion | (1,150) | (1,150)
+Long-term debt, net | $ | 9,082 | $ | 9,629
