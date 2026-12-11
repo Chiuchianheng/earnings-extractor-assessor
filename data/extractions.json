@@ -2720,5 +2720,137 @@
     "press_release_url": "https://www.sec.gov/Archives/edgar/data/915779/000162828026078138/dakt-20261031x8kexx991.htm",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/915779/000162828026078138/0001628280-26-078138-index.htm",
     "saved_at": "2026-12-11T06:09:06+08:00"
+  },
+  {
+    "cik": "798081",
+    "company": "LAKELAND INDUSTRIES INC",
+    "accession": "0001193125-26-493181",
+    "release_date": "2026-12-10",
+    "period_end": "2026-10-31",
+    "period_label": "quarter ended 31 October 2026",
+    "figures": {
+      "revenue": {
+        "value": 48.375,
+        "unit": "USD millions",
+        "quote": "Net sales | $ | 48,375 | $ | 47,586 | $ | 145,930 | $ | 146,828"
+      },
+      "operating_income": {
+        "value": -2.333,
+        "unit": "USD millions",
+        "quote": "Operating loss | (2,333 | ) | (1,622 | ) | (3,389 | ) | (10,298 | )"
+      },
+      "net_income": {
+        "value": -2.695,
+        "unit": "USD millions",
+        "quote": "Net loss | $ | (2,695 | ) | $ | (15,955 | ) | $ | (7,255 | ) | $ | (19,102 | )"
+      },
+      "diluted_eps": {
+        "value": -0.27,
+        "unit": "USD per share",
+        "quote": "Diluted | $ | (0.27 | ) | $ | (1.64 | ) | $ | (0.73 | ) | $ | (2.00 | )"
+      }
+    },
+    "guidance": {
+      "text": "The company reiterates its target of high single-digit year-over-year revenue growth for fiscal 2027, excluding divested product lines.",
+      "quote": "The Company reiterates its target of high single-digit year-over-year revenue growth for fiscal 2027 as well as over the longer term, excluding divested product lines."
+    },
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "The CEO says Industrial revenue grew about 19% year over year, excluding divestitures, and led growth in the quarter.",
+        "quote": "Our Industrial business led our growth in the third quarter, with revenue up approximately 19% year over year, excluding divestitures."
+      },
+      {
+        "id": "M2",
+        "topic": "margins",
+        "claim": "The CFO says gross margin expanded 468 basis points year over year and Adjusted EBITDA improved significantly.",
+        "quote": "Gross margin expanded 468 basis points year over year, Adjusted EBITDA improved significantly compared with the prior-year quarter, and Adjusted EBITDA excluding FX increased by approximately $1.8 million year over year."
+      },
+      {
+        "id": "M3",
+        "topic": "costs",
+        "claim": "The CFO says operating expenses fell both sequentially and year over year, with restructuring to be completed by fiscal year-end.",
+        "quote": "Operating expenses declined both sequentially and year over year, and we expect to complete our remaining restructuring actions by fiscal year-end, positioning us to realize increasing benefits over the coming quarters."
+      },
+      {
+        "id": "M4",
+        "topic": "costs",
+        "claim": "The CFO says tariffs, foreign currency and certain operating costs continue to present challenges.",
+        "quote": "While tariffs, foreign currency fluctuations and certain operating costs continue to present challenges, we believe the actions underway provide further opportunities to improve profitability."
+      }
+    ],
+    "tone": {
+      "label": "balanced",
+      "reason": "Management stresses progress in revenue, margin and costs, but says there is still work to do and names tariffs, currency and costs as challenges."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/798081-0001193125-26-493181.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/798081/000119312526493181/lake-ex99_1.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/798081/000119312526493181/0001193125-26-493181-index.htm",
+    "saved_at": "2026-12-12T06:09:14+08:00"
+  },
+  {
+    "cik": "807863",
+    "company": "MITEK SYSTEMS INC",
+    "accession": "0000807863-26-000048",
+    "release_date": "2026-12-10",
+    "period_end": "2026-09-30",
+    "period_label": "quarter ended 30 September 2026",
+    "figures": {
+      "revenue": {
+        "value": 47.519,
+        "unit": "USD millions",
+        "quote": "Total revenue | 47,519 | 44,779 | 200,642 | 179,691"
+      },
+      "operating_income": {
+        "value": 4.396,
+        "unit": "USD millions",
+        "quote": "Operating income | 4,396 | 4,690 | 34,929 | 16,790"
+      },
+      "net_income": {
+        "value": 3.935,
+        "unit": "USD millions",
+        "quote": "Net income | $ | 3,935 | $ | 1,860 | $ | 24,610 | $ | 8,796"
+      },
+      "diluted_eps": {
+        "value": 0.08,
+        "unit": "USD per share",
+        "quote": "Net income per share—diluted | $ | 0.08 | $ | 0.04 | $ | 0.50 | $ | 0.19"
+      }
+    },
+    "guidance": {
+      "text": "Mitek guides total revenue of $209 to $219 million for fiscal 2027 and $51 to $53 million for the first quarter of fiscal 2027.",
+      "quote": "Total revenue | $209 - $219 million | $51 - $53 million"
+    },
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "The CEO says fiscal 2026 revenue was a record of over $200 million, ahead of the outlook, with Fraud and Identity SaaS revenue up 24%.",
+        "quote": "We exceeded our outlook, delivering record revenue of over $200 million. Our Fraud and Identity SaaS revenue grew 24%"
+      },
+      {
+        "id": "M2",
+        "topic": "outlook",
+        "claim": "The CEO says the committed book of Fraud and Identity SaaS contracts grew more than 40% in fiscal 2026.",
+        "quote": "We enter the year from a position of strength, with more than 40% growth in our committed book of Fraud and Identity SaaS contracts in fiscal 2026 and rising demand for our capabilities across the customer lifecycle."
+      },
+      {
+        "id": "M3",
+        "topic": "outlook",
+        "claim": "The CEO says fiscal 2027 is about growing and reinvesting in the business while delivering solid Fraud and Identity SaaS growth.",
+        "quote": "Together, these indicators give us confidence in our ability to deliver solid Fraud and Identity SaaS growth, while reinvesting in the business to create long-term shareholder value."
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "The CEO calls fiscal 2026 a record year that beat the outlook, speaks of a position of strength and voices confidence in growth."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/807863-0000807863-26-000048.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/807863/000080786326000048/mitk-20260930xexx991xq426e.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/807863/000080786326000048/0000807863-26-000048-index.htm",
+    "saved_at": "2026-12-12T06:09:14+08:00"
   }
 ]
