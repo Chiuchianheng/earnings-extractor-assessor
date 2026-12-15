@@ -2966,5 +2966,123 @@
     "press_release_url": "https://www.sec.gov/Archives/edgar/data/788329/000117184326008002/exh_991.htm",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/788329/000117184326008002/0001171843-26-008002-index.htm",
     "saved_at": "2026-12-13T06:09:05+08:00"
+  },
+  {
+    "cik": "811830",
+    "company": "Santander Holdings USA, Inc.",
+    "accession": "0000811830-26-000061",
+    "release_date": "2026-12-14",
+    "period_end": "2026-09-30",
+    "period_label": "quarter ended 30 September 2026",
+    "figures": {
+      "revenue": {
+        "value": 2589,
+        "unit": "USD millions",
+        "quote": "Net revenue 2,589 2,327 2,299 2,353 2,393"
+      },
+      "operating_income": null,
+      "net_income": {
+        "value": 245,
+        "unit": "USD millions",
+        "quote": "Net income / (loss) 245 585 414 325 456"
+      },
+      "diluted_eps": null
+    },
+    "guidance": null,
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "Net interest income and margin were strong, driven by loan growth and the Webster acquisition.",
+        "quote": "Strong NII and NIM performance driven by loan growth and the Webster acquisition"
+      },
+      {
+        "id": "M2",
+        "topic": "profit",
+        "claim": "Net income fell by double digits as higher operating expenses, credit loss expense and lower non-interest income offset revenue growth.",
+        "quote": "Double -digit decline in net income due to a combination of higher operating expenses, credit loss expense and lower non -interest income, offsetting the growth in revenue"
+      },
+      {
+        "id": "M3",
+        "topic": "costs",
+        "claim": "Higher compensation and benefits came mainly from the Webster acquisition, which added employees and related costs.",
+        "quote": "Higher compensation & benefits was primarily attributable to the acquisition of Webster, which added employees and other related costs"
+      }
+    ],
+    "tone": {
+      "label": "balanced",
+      "reason": "The presentation calls NII and NIM performance strong but also notes a double-digit decline in net income from higher expenses and credit losses."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/811830-0000811830-26-000061.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/811830/000081183026000061/a3q26shusafixedincomepre.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/811830/000081183026000061/0000811830-26-000061-index.htm",
+    "saved_at": "2026-12-16T06:09:08+08:00"
+  },
+  {
+    "cik": "779544",
+    "company": "ARK RESTAURANTS CORP",
+    "accession": "0000779544-26-000042",
+    "release_date": "2026-12-14",
+    "period_end": "2026-10-03",
+    "period_label": "quarter ended 3 October 2026",
+    "figures": {
+      "revenue": {
+        "value": 37.495,
+        "unit": "USD millions",
+        "quote": "TOTAL REVENUES | $ | 37,495"
+      },
+      "operating_income": {
+        "value": -3.24,
+        "unit": "USD millions",
+        "quote": "OPERATING LOSS | (3,240)"
+      },
+      "net_income": {
+        "value": -3.508,
+        "unit": "USD millions",
+        "quote": "NET LOSS ATTRIBUTABLE TO ARK RESTAURANTS CORP. | $ | (3,508)"
+      },
+      "diluted_eps": {
+        "value": -0.97,
+        "unit": "USD per share",
+        "quote": "Diluted | $ | (0.97)"
+      }
+    },
+    "guidance": null,
+    "management": [
+      {
+        "id": "M1",
+        "topic": "profit",
+        "claim": "The CEO says fourth-quarter and full-year results were significantly affected by the Bryant Park litigation.",
+        "quote": "Our fourth quarter and fiscal year results were significantly affected by our ongoing litigation involving our Bryant Park operations"
+      },
+      {
+        "id": "M2",
+        "topic": "costs",
+        "claim": "Legal, consulting and public affairs fees for the dispute exceeded $500,000 in the quarter and were about $2.1 million for the year.",
+        "quote": "Legal, consulting and public affairs fees related to the dispute exceeded $500,000 in the quarter and totaled approximately $2.1 million for the year."
+      },
+      {
+        "id": "M3",
+        "topic": "revenue",
+        "claim": "The event business at the Bryant Park Grill has suffered, hurting revenue and cash flow.",
+        "quote": "our event business at the Bryant Park Grill has suffered, which has impacted our revenue and cash flow"
+      },
+      {
+        "id": "M4",
+        "topic": "other",
+        "claim": "The Las Vegas operations at New York-New York kept increasing cash flow despite lower traffic on the Strip.",
+        "quote": "our operations at the New York-New York Hotel and Casino in Las Vegas continued to show increased cash flow despite lower customer traffic on the Las Vegas Strip"
+      }
+    ],
+    "tone": {
+      "label": "cautious",
+      "reason": "The CEO stresses the litigation's impact, a difficult D.C. market and softer Florida markets, with a few positives in Las Vegas and two restaurants."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/779544-0000779544-26-000042.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/779544/000077954426000042/a20268-kearningsreleaseex.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/779544/000077954426000042/0000779544-26-000042-index.htm",
+    "saved_at": "2026-12-16T06:09:08+08:00"
   }
 ]
