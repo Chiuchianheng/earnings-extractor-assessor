@@ -3084,5 +3084,135 @@
     "press_release_url": "https://www.sec.gov/Archives/edgar/data/779544/000077954426000042/a20268-kearningsreleaseex.htm",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/779544/000077954426000042/0000779544-26-000042-index.htm",
     "saved_at": "2026-12-16T06:09:08+08:00"
+  },
+  {
+    "cik": "1482541",
+    "company": "BNB Standard Corp",
+    "accession": "0001482541-26-000098",
+    "release_date": "2026-12-15",
+    "period_end": "2026-10-31",
+    "period_label": "quarter ended 31 October 2026",
+    "figures": {
+      "revenue": null,
+      "operating_income": null,
+      "net_income": {
+        "value": 22.1,
+        "unit": "USD millions",
+        "quote": "Net Income: Reported net income of $22.1 million, or $0.42 per basic and diluted share."
+      },
+      "diluted_eps": {
+        "value": 0.42,
+        "unit": "USD per share",
+        "quote": "Net Income: Reported net income of $22.1 million, or $0.42 per basic and diluted share."
+      }
+    },
+    "guidance": {
+      "text": "The company says its near-term priorities are to start staking, drive operational and strategic execution and resolve the pending AMA litigation; it gives no financial outlook.",
+      "quote": "the Company’s near-term priorities are focused on commencing staking operations, driving operational and strategic execution and resolving the pending AMA litigation"
+    },
+    "management": [
+      {
+        "id": "M1",
+        "topic": "profit",
+        "claim": "Net income came mainly from an unrealised gain on digital assets, partly offset by a non-cash loss on warrant liabilities.",
+        "quote": "Results were driven primarily by a $60.5 million unrealized gain on digital assets, of which $60.2 million related to BNB, partially offset by a $31.7 million non-cash loss on the change in fair value of warrant liabilities."
+      },
+      {
+        "id": "M2",
+        "topic": "revenue",
+        "claim": "Retail and Industry segment revenue fell slightly to $7.0 million from $7.1 million a year earlier.",
+        "quote": "Revenue from the Retail and Industry segment was $7.0 million, compared to $7.1 million in the prior-year quarter, a decrease of 2.0%"
+      },
+      {
+        "id": "M3",
+        "topic": "margins",
+        "claim": "Gross margin rose to 30.8% from 29.3%.",
+        "quote": "Gross profit was $2.2 million, compared to $2.1 million in the prior-year quarter, and gross margin increased to 30.8% from 29.3%."
+      },
+      {
+        "id": "M4",
+        "topic": "other",
+        "claim": "The BNB price fell 36.0% between 31 October and 12 December 2026.",
+        "quote": "On December 12, 2026, the price of BNB was $449.62 at midnight UTC, a decrease of 36.0% from $703.06 at October 31, 2026."
+      }
+    ],
+    "tone": {
+      "label": "balanced",
+      "reason": "The release reports a quarterly profit from digital asset gains but also states the 36.0% fall in the BNB price since quarter end and the lack of Airdrop income."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/1482541-0001482541-26-000098.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/1482541/000148254126000098/exhibit991-earningsrelea.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1482541/000148254126000098/0001482541-26-000098-index.htm",
+    "saved_at": "2026-12-17T06:09:00+08:00"
+  },
+  {
+    "cik": "46619",
+    "company": "HEICO CORP",
+    "accession": "0000046619-26-000023",
+    "release_date": "2026-12-15",
+    "period_end": "2026-10-31",
+    "period_label": "quarter ended 31 October 2026",
+    "figures": {
+      "revenue": {
+        "value": 1459.144,
+        "unit": "USD millions",
+        "quote": "Net sales | $1,459,144 | $1,209,411"
+      },
+      "operating_income": {
+        "value": 376.949,
+        "unit": "USD millions",
+        "quote": "Operating income | 376,949 | 279,022"
+      },
+      "net_income": {
+        "value": 250.424,
+        "unit": "USD millions",
+        "quote": "Net income attributable to HEICO | $250,424 | $188,296"
+      },
+      "diluted_eps": {
+        "value": 1.77,
+        "unit": "USD per share",
+        "quote": "Diluted | $1.77 | $1.33"
+      }
+    },
+    "guidance": {
+      "text": "For fiscal 2027, HEICO expects net sales growth in both its Flight Support Group and Electronic Technologies Group.",
+      "quote": "Looking ahead to fiscal 2027, we expect net sales growth in both the Flight Support Group and Electronic Technologies Group, supported by continuing demand for the majority of our products and contributions from recent acquisitions."
+    },
+    "management": [
+      {
+        "id": "M1",
+        "topic": "profit",
+        "claim": "The co-CEOs call it an outstanding quarter with record net income, operating income and net sales.",
+        "quote": "HEICO and its Team Members continue to deliver, as we report another outstanding quarter, highlighted by record net income, operating income and net sales."
+      },
+      {
+        "id": "M2",
+        "topic": "revenue",
+        "claim": "They credit strong organic growth in both segments, acquisitions and a wider operating margin.",
+        "quote": "Our exceptional performance reflects very strong organic net sales growth in both of our operating segments, contributions from our profitable fiscal 2026 acquisitions and continued expansion of our consolidated operating margin."
+      },
+      {
+        "id": "M3",
+        "topic": "margins",
+        "claim": "Electronic Technologies Group operating income rose 72% on 35% sales growth, with margin up to 29.6%.",
+        "quote": "We are thrilled to report a 72% increase in operating income on net sales growth of 35%, along with a remarkable expansion of our operating margin to 29.6%, up from 23.3% in the fourth quarter of fiscal 2025."
+      },
+      {
+        "id": "M4",
+        "topic": "outlook",
+        "claim": "They expect net sales growth in both segments in fiscal 2027.",
+        "quote": "Looking ahead to fiscal 2027, we expect net sales growth in both the Flight Support Group and Electronic Technologies Group"
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "The co-CEOs describe an outstanding quarter of records and expect sales growth in both segments in fiscal 2027."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/46619-0000046619-26-000023.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/46619/000004661926000023/a10312026ex991earningsrele.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/46619/000004661926000023/0000046619-26-000023-index.htm",
+    "saved_at": "2026-12-17T06:09:00+08:00"
   }
 ]
