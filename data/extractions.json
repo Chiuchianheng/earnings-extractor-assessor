@@ -3214,5 +3214,143 @@
     "press_release_url": "https://www.sec.gov/Archives/edgar/data/46619/000004661926000023/a10312026ex991earningsrele.htm",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/46619/000004661926000023/0000046619-26-000023-index.htm",
     "saved_at": "2026-12-17T06:09:00+08:00"
+  },
+  {
+    "cik": "836690",
+    "company": "INNOVATIVE SOLUTIONS & SUPPORT INC",
+    "accession": "0001104659-26-138117",
+    "release_date": "2026-12-17",
+    "period_end": "2026-09-30",
+    "period_label": "quarter ended 30 September 2026",
+    "figures": {
+      "revenue": {
+        "value": 34.511106,
+        "unit": "USD millions",
+        "quote": "Total net sales | 34,511,106"
+      },
+      "operating_income": {
+        "value": 7.265098,
+        "unit": "USD millions",
+        "quote": "Operating income | 7,265,098"
+      },
+      "net_income": {
+        "value": 4.130527,
+        "unit": "USD millions",
+        "quote": "Net income | $ | 4,130,527"
+      },
+      "diluted_eps": {
+        "value": 0.22,
+        "unit": "USD per share",
+        "quote": "Diluted | $ | 0.22"
+      }
+    },
+    "guidance": {
+      "text": "The company expects gross margin in the mid-to-high 40% range in fiscal 2027, with a full year of contribution from Aydin Displays.",
+      "quote": "The Company expects gross margin in the mid-to-high 40% range in fiscal 2027, reflecting a full year of contribution from Aydin Displays."
+    },
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "The CEO says fourth quarter revenue rose 55% from last year, including 22% organic growth.",
+        "quote": "We finished fiscal 2026 on a strong note, with fourth quarter revenue up 55% compared to last year, including 22% organic growth"
+      },
+      {
+        "id": "M2",
+        "topic": "margins",
+        "claim": "The company says gross margin fell to 47.4% from 63.2%, a prior-year level it describes as elevated.",
+        "quote": "Gross margin was 47.4%, down from 63.2%, which was elevated in the fourth quarter of 2025 by limited F-16 sales during the manufacturing transition and high-margin software sales to the air transport market."
+      },
+      {
+        "id": "M3",
+        "topic": "costs",
+        "claim": "The company says operating expenses were almost unchanged as a share of revenue, which it says shows operating leverage.",
+        "quote": "Operating expenses were 26.3% of revenue, up only marginally from 26.2% last year, highlighting the operating leverage in the business."
+      },
+      {
+        "id": "M4",
+        "topic": "outlook",
+        "claim": "The CEO says the company remains confident in its mid-term target of $250 million in revenue.",
+        "quote": "We enter fiscal 2027 with positive momentum and remain confident in our mid-term target of $250 million in revenue, supported by organic growth and strategic acquisitions."
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "The CEO says the year finished \"on a strong note\" and that the company enters fiscal 2027 \"with positive momentum\"."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/836690-0001104659-26-138117.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/836690/000110465926138117/tm2632106d1_ex99-1.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/836690/000110465926138117/0001104659-26-138117-index.htm",
+    "saved_at": "2026-12-23T06:08:55+08:00"
+  },
+  {
+    "cik": "1802974",
+    "company": "Mission Produce, Inc.",
+    "accession": "0001802974-26-000053",
+    "release_date": "2026-12-17",
+    "period_end": "2026-10-31",
+    "period_label": "quarter ended 31 October 2026",
+    "figures": {
+      "revenue": {
+        "value": 455.1,
+        "unit": "USD millions",
+        "quote": "Net sales | $ | 455.1"
+      },
+      "operating_income": {
+        "value": 29.8,
+        "unit": "USD millions",
+        "quote": "Operating income | 29.8"
+      },
+      "net_income": {
+        "value": 16.7,
+        "unit": "USD millions",
+        "quote": "Net income attributable to Mission Produce | $ | 16.7"
+      },
+      "diluted_eps": {
+        "value": 0.19,
+        "unit": "USD per share",
+        "quote": "Diluted | $ | 0.19"
+      }
+    },
+    "guidance": {
+      "text": "The company expects consolidated Adjusted EBITDA (a non-GAAP measure) of $43 million to $53 million for the first half of fiscal 2027.",
+      "quote": "For the first half of fiscal 2027, consolidated Adjusted EBITDA is expected to range from $43 million to $53 million"
+    },
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "The company says fourth quarter revenue rose 43%, on higher avocado volume and the inclusion of Prepared Foods sales.",
+        "quote": "Total revenue for the fourth quarter of fiscal 2026 increased 43% to $455.1 million compared to the same period last year, due to higher avocado volume sold as well as the inclusion of sales from the Prepared Foods segment."
+      },
+      {
+        "id": "M2",
+        "topic": "profit",
+        "claim": "The CEO says fourth quarter Adjusted EBITDA rose 39% to $57.5 million, above the guidance range.",
+        "quote": "We also finished the year on a strong note, with fourth-quarter Adjusted EBITDA increasing 39% to $57.5 million, above the high end of our guidance range."
+      },
+      {
+        "id": "M3",
+        "topic": "margins",
+        "claim": "The company says gross margin fell 90 basis points to 16.6% of revenue.",
+        "quote": "gross margin decreased 90 basis points compared to the same period last year, to 16.6% of revenue"
+      },
+      {
+        "id": "M4",
+        "topic": "outlook",
+        "claim": "The CEO expects high single-digit to double-digit Adjusted EBITDA growth in the first half of fiscal 2027, against estimated combined 2026 results.",
+        "quote": "we expect high single-digit to double-digit consolidated Adjusted EBITDA growth in the first half of the year compared to estimated combined 2026 results"
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "The CEO calls fiscal 2026 \"a transformative year\" that finished \"on a strong note\", though the outlook expects lower farming segments earnings."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/1802974-0001802974-26-000053.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/1802974/000180297426000053/exh991avoq42026earningsrel.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1802974/000180297426000053/0001802974-26-000053-index.htm",
+    "saved_at": "2026-12-23T06:08:55+08:00"
   }
 ]
