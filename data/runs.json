@@ -9737,5 +9737,91 @@
       }
     ],
     "offline": false
+  },
+  {
+    "run_at": "2026-12-30T06:37:46+08:00",
+    "agent": "assessor",
+    "brief": "briefs/2026-12-30-assess.md",
+    "brief_checked": true,
+    "sources": {
+      "ok": 2,
+      "total": 3,
+      "failures": [
+        {
+          "name": "SABINE ROYALTY TRUST company facts",
+          "detail": "blocked_by_routine_network: data.sec.gov (the network proxy answered 403)"
+        }
+      ]
+    },
+    "counts": {
+      "to_assess": 3,
+      "checked": 3,
+      "rechecks": 1,
+      "confirmed": 3,
+      "mismatch": 0,
+      "cannot_check": 9
+    },
+    "companies": [
+      {
+        "cik": "710752",
+        "company": "SABINE ROYALTY TRUST",
+        "accession": "0001193125-26-487939",
+        "period_label": "month ended 30 November 2026 (December 2026 distribution)",
+        "recheck": true,
+        "confirmed": 0,
+        "mismatch": 0,
+        "cannot_check": 4,
+        "claims_match": 1,
+        "claims_mismatch": 0,
+        "ratings": {
+          "S1": 5,
+          "S2": 5,
+          "S3": 3
+        }
+      },
+      {
+        "cik": "1506251",
+        "company": "Citius Pharmaceuticals, Inc.",
+        "accession": "0001213900-26-132618",
+        "period_label": "fiscal year ended 30 September 2026",
+        "recheck": false,
+        "confirmed": 0,
+        "mismatch": 0,
+        "cannot_check": 4,
+        "claims_match": 2,
+        "claims_mismatch": 0,
+        "ratings": {
+          "S1": 5,
+          "S2": 5,
+          "S3": 2
+        }
+      },
+      {
+        "cik": "1726978",
+        "company": "Goosehead Insurance, Inc.",
+        "accession": "0001726978-26-000103",
+        "period_label": "quarter ended 30 September 2026",
+        "recheck": false,
+        "confirmed": 3,
+        "mismatch": 0,
+        "cannot_check": 1,
+        "claims_match": 4,
+        "claims_mismatch": 0,
+        "ratings": {
+          "S1": 5,
+          "S2": 5,
+          "S3": 4
+        }
+      }
+    ],
+    "headline": "Checked 3 extractions: 3 figures confirmed, 0 mismatches, 9 cannot check.",
+    "radar_check": {
+      "watch_run_at": "2026-12-30T06:09:03+08:00",
+      "watch_brief": "briefs/2026-12-30-watch.md",
+      "brief_says": 12,
+      "saved_for_run": 12,
+      "match": true
+    },
+    "offline": false
   }
 ]
