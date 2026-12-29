@@ -3352,5 +3352,124 @@
     "press_release_url": "https://www.sec.gov/Archives/edgar/data/1802974/000180297426000053/exh991avoq42026earningsrel.htm",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/1802974/000180297426000053/0001802974-26-000053-index.htm",
     "saved_at": "2026-12-23T06:08:55+08:00"
+  },
+  {
+    "cik": "1506251",
+    "company": "Citius Pharmaceuticals, Inc.",
+    "accession": "0001213900-26-132618",
+    "release_date": "2026-12-23",
+    "period_end": "2026-09-30",
+    "period_label": "fiscal year ended 30 September 2026",
+    "figures": {
+      "revenue": null,
+      "operating_income": null,
+      "net_income": null,
+      "diluted_eps": null
+    },
+    "guidance": null,
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "LYMPHIR brought in $9.2 million of sales in less than twelve months on the market.",
+        "quote": "we moved from a development-stage portfolio to a business with commercial revenue, as LYMPHIR delivered $9.2 million in sales in under twelve months on the market"
+      },
+      {
+        "id": "M2",
+        "topic": "revenue",
+        "claim": "Wholesalers bought more in October and November together than in the whole fiscal fourth quarter.",
+        "quote": "Wholesaler purchases across October and November alone outpaced the whole fiscal fourth quarter ending September 30, 2026"
+      },
+      {
+        "id": "M3",
+        "topic": "costs",
+        "claim": "General and administrative expenses rose to $46.2 million in fiscal 2026 from $18.5 million the year before.",
+        "quote": "General and administrative expenses rose to $46.2 million in fiscal 2026 from $18.5 million in fiscal 2025"
+      },
+      {
+        "id": "M4",
+        "topic": "outlook",
+        "claim": "The priorities for 2027 are wider LYMPHIR adoption, a regulatory path for Mino-Lok and a stronger financial position.",
+        "quote": "Looking ahead to 2027, our priorities are to broaden LYMPHIR adoption across treating institutions, define the regulatory path for Mino-Lok, and strengthen our financial position"
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "The CEO says demand has strengthened and speaks of LYMPHIR's continued growth trajectory, while naming a stronger financial position as a priority."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/1506251-0001213900-26-132618.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/1506251/000121390026132618/ea031640501ex99-1.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1506251/000121390026132618/0001213900-26-132618-index.htm",
+    "saved_at": "2026-12-30T06:09:03+08:00"
+  },
+  {
+    "cik": "1726978",
+    "company": "Goosehead Insurance, Inc.",
+    "accession": "0001726978-26-000103",
+    "release_date": "2026-12-23",
+    "period_end": "2026-09-30",
+    "period_label": "quarter ended 30 September 2026",
+    "figures": {
+      "revenue": {
+        "value": 110.118,
+        "unit": "USD millions",
+        "quote": "Total revenues | 110,118"
+      },
+      "operating_income": {
+        "value": 22.877,
+        "unit": "USD millions",
+        "quote": "Income from operations | 22,877"
+      },
+      "net_income": {
+        "value": 6.888,
+        "unit": "USD millions",
+        "quote": "Net Income attributable to Goosehead Insurance, Inc. | $ | 6,888"
+      },
+      "diluted_eps": {
+        "value": 0.28,
+        "unit": "USD per share",
+        "quote": "Diluted | $ | 0.28"
+      }
+    },
+    "guidance": {
+      "text": "Goosehead reaffirms its full-year 2026 guidance and expects total revenues to grow organically between 12% and 19%.",
+      "quote": "We are reaffirming guidance for the full year 2026 as follows: •Total revenues are expected to grow organically between 12% and 19%"
+    },
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "The CEO calls the quarter strong, with total revenue up 17% and core revenue (a non-GAAP measure) up 13%.",
+        "quote": "We delivered strong third quarter results, with total revenue of $110.1 million, up 17%, and core revenue of $94.7 million, up 13%"
+      },
+      {
+        "id": "M2",
+        "topic": "profit",
+        "claim": "Net income, before the noncontrolling interests' share, fell to $12.4 million from $13.9 million a year ago.",
+        "quote": "Third quarter net income of $12.4 million decreased from net income of $13.9 million a year ago"
+      },
+      {
+        "id": "M3",
+        "topic": "costs",
+        "claim": "Total operating expenses rose to $87.2 million from $71.5 million a year earlier.",
+        "quote": "Total operating expenses for the third quarter of 2026 were $87.2 million, up from $71.5 million in the prior-year period"
+      },
+      {
+        "id": "M4",
+        "topic": "margins",
+        "claim": "The adjusted EBITDA margin (a non-GAAP measure) fell by 3 percentage points to 30%.",
+        "quote": "Adjusted EBITDA Margin* decreased 3 percentage points over the prior-year period to 30%"
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "The CEO describes strong third quarter results and a substantial growth opportunity ahead."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/1726978-0001726978-26-000103.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/1726978/000172697826000103/a20260930-earningsrelease1.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1726978/000172697826000103/0001726978-26-000103-index.htm",
+    "saved_at": "2026-12-30T06:09:03+08:00"
   }
 ]
