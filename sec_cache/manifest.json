@@ -1,10 +1,10 @@
 {
-  "fetched_at": "2026-12-28T09:37:40+08:00",
+  "fetched_at": "2026-12-29T11:36:55+08:00",
   "fetched_by": "the GitHub fetch",
   "offline": false,
   "radar_window": {
     "start": "2026-12-21",
-    "end": "2026-12-27",
+    "end": "2026-12-28",
     "first_run": false,
     "note": null
   },
@@ -14,87 +14,87 @@
   "sources": [
     {
       "name": "Earnings radar, page 1",
-      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-21&enddt=2026-12-27",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-21&enddt=2026-12-28",
       "ok": true,
-      "detail": "HTTP 200, 16 KB in 104 ms"
+      "detail": "HTTP 200, 16 KB in 189 ms"
     },
     {
       "name": "Alphabet filings list",
       "url": "https://data.sec.gov/submissions/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 148 KB in 118 ms"
+      "detail": "HTTP 200, 148 KB in 250 ms"
     },
     {
       "name": "Amazon filings list",
       "url": "https://data.sec.gov/submissions/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 156 KB in 15 ms"
+      "detail": "HTTP 200, 156 KB in 133 ms"
     },
     {
       "name": "Meta Platforms filings list",
       "url": "https://data.sec.gov/submissions/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 153 KB in 16 ms"
+      "detail": "HTTP 200, 153 KB in 131 ms"
     },
     {
-      "name": "Track Group, Inc. filing index",
-      "url": "https://www.sec.gov/Archives/edgar/data/1045942/000143774926040554/index.json",
+      "name": "Citius Pharmaceuticals, Inc. filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/1506251/000121390026132618/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 703 ms"
+      "detail": "HTTP 200, 1 KB in 94 ms"
     },
     {
-      "name": "Track Group, Inc. filing index page",
-      "url": "https://www.sec.gov/Archives/edgar/data/1045942/000143774926040554/0001437749-26-040554-index.htm",
+      "name": "Citius Pharmaceuticals, Inc. press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/1506251/000121390026132618/ea031640501ex99-1.htm",
       "ok": true,
-      "detail": "HTTP 200, 10 KB in 277 ms"
+      "detail": "HTTP 200, 105 KB in 110 ms"
     },
     {
-      "name": "Track Group, Inc. press release",
-      "url": "https://www.sec.gov/Archives/edgar/data/1045942/000143774926040554/ex_1061442.htm",
+      "name": "Goosehead Insurance, Inc. filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/1726978/000172697826000103/index.json",
       "ok": true,
-      "detail": "HTTP 200, 187 KB in 193 ms"
+      "detail": "HTTP 200, 1 KB in 72 ms"
     },
     {
-      "name": "CITIUS ONCOLOGY, INC. filing index",
-      "url": "https://www.sec.gov/Archives/edgar/data/1851484/000121390026132617/index.json",
+      "name": "Goosehead Insurance, Inc. filing index page",
+      "url": "https://www.sec.gov/Archives/edgar/data/1726978/000172697826000103/0001726978-26-000103-index.htm",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 99 ms"
+      "detail": "HTTP 200, 10 KB in 224 ms"
     },
     {
-      "name": "CITIUS ONCOLOGY, INC. press release",
-      "url": "https://www.sec.gov/Archives/edgar/data/1851484/000121390026132617/ea031640401ex99-1.htm",
+      "name": "Goosehead Insurance, Inc. press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/1726978/000172697826000103/a20260930-earningsrelease1.htm",
       "ok": true,
-      "detail": "HTTP 200, 94 KB in 204 ms"
+      "detail": "HTTP 200, 902 KB in 78 ms"
     },
     {
       "name": "Alphabet company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 3,175 KB in 48 ms"
+      "detail": "HTTP 200, 3,175 KB in 177 ms"
     },
     {
       "name": "Amazon company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 4,447 KB in 22 ms"
+      "detail": "HTTP 200, 4,447 KB in 223 ms"
     },
     {
       "name": "Meta Platforms company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 2,745 KB in 45 ms"
+      "detail": "HTTP 200, 2,745 KB in 171 ms"
     },
     {
-      "name": "Track Group, Inc. company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001045942.json",
+      "name": "Citius Pharmaceuticals, Inc. company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001506251.json",
       "ok": true,
-      "detail": "HTTP 200, 2,895 KB in 377 ms"
+      "detail": "HTTP 200, 1,617 KB in 195 ms"
     },
     {
-      "name": "CITIUS ONCOLOGY, INC. company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001851484.json",
+      "name": "Goosehead Insurance, Inc. company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001726978.json",
       "ok": true,
-      "detail": "HTTP 200, 395 KB in 63 ms"
+      "detail": "HTTP 200, 1,550 KB in 172 ms"
     },
     {
       "name": "SABINE ROYALTY TRUST company facts",
@@ -105,18 +105,18 @@
   ],
   "files": [
     "data.sec.gov_api_xbrl_companyfacts_CIK0001018724.json",
-    "data.sec.gov_api_xbrl_companyfacts_CIK0001045942.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001326801.json",
+    "data.sec.gov_api_xbrl_companyfacts_CIK0001506251.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001652044.json",
-    "data.sec.gov_api_xbrl_companyfacts_CIK0001851484.json",
+    "data.sec.gov_api_xbrl_companyfacts_CIK0001726978.json",
     "data.sec.gov_submissions_CIK0001018724.json",
     "data.sec.gov_submissions_CIK0001326801.json",
     "data.sec.gov_submissions_CIK0001652044.json",
     "efts.sec.gov_search-index_from0.json",
-    "www.sec.gov_Archives_edgar_data_1045942_000143774926040554_0001437749-26-040554-index.htm",
-    "www.sec.gov_Archives_edgar_data_1045942_000143774926040554_ex_1061442.htm",
-    "www.sec.gov_Archives_edgar_data_1045942_000143774926040554_index.json",
-    "www.sec.gov_Archives_edgar_data_1851484_000121390026132617_ea031640401ex99-1.htm",
-    "www.sec.gov_Archives_edgar_data_1851484_000121390026132617_index.json"
+    "www.sec.gov_Archives_edgar_data_1506251_000121390026132618_ea031640501ex99-1.htm",
+    "www.sec.gov_Archives_edgar_data_1506251_000121390026132618_index.json",
+    "www.sec.gov_Archives_edgar_data_1726978_000172697826000103_0001726978-26-000103-index.htm",
+    "www.sec.gov_Archives_edgar_data_1726978_000172697826000103_a20260930-earningsrelease1.htm",
+    "www.sec.gov_Archives_edgar_data_1726978_000172697826000103_index.json"
   ]
 }
